@@ -2,4 +2,4 @@ Blop is "2.5D" puzzle game designed to mobile phones, where you simply need get 
 
 Project tought me a lot about Unity, C# and smart coding practices. I started innovating this project in fall 2016 and I made it whenever I had time from school. Currently project has been suspended for time limitations. Whole game is made solely by me.
 
-Game can be played in [Here](https://jamppajoo.github.io/)
+Game can be played and downloaded in [Here](https://jamppajoo.github.io/)
